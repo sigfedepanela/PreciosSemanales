@@ -298,7 +298,7 @@
         }
 
         function style_Precios_por_Departamento_2_0(feature) {
-            if (feature.properties['Precio ($) por Kg'] >= 3400.000000 && feature.properties['Precio ($) por Kg'] <= 3621.000000 ) {
+            if (feature.properties['Precio ($) por Kg'] >= 3220.000000 && feature.properties['Precio ($) por Kg'] <= 3504.000000 ) {
                 return {
                 pane: 'pane_Precios_por_Departamento_2',
                 opacity: 1,
@@ -313,7 +313,7 @@
                 interactive: true,
             }
             }
-            if (feature.properties['Precio ($) por Kg'] >= 3621.000000 && feature.properties['Precio ($) por Kg'] <= 4083.000000 ) {
+            if (feature.properties['Precio ($) por Kg'] >= 3504.000000 && feature.properties['Precio ($) por Kg'] <= 4028.000000 ) {
                 return {
                 pane: 'pane_Precios_por_Departamento_2',
                 opacity: 1,
@@ -328,7 +328,7 @@
                 interactive: true,
             }
             }
-            if (feature.properties['Precio ($) por Kg'] >= 4083.000000 && feature.properties['Precio ($) por Kg'] <= 4816.000000 ) {
+            if (feature.properties['Precio ($) por Kg'] >= 4028.000000 && feature.properties['Precio ($) por Kg'] <= 4716.000000 ) {
                 return {
                 pane: 'pane_Precios_por_Departamento_2',
                 opacity: 1,
@@ -343,7 +343,7 @@
                 interactive: true,
             }
             }
-            if (feature.properties['Precio ($) por Kg'] >= 4816.000000 && feature.properties['Precio ($) por Kg'] <= 5243.000000 ) {
+            if (feature.properties['Precio ($) por Kg'] >= 4716.000000 && feature.properties['Precio ($) por Kg'] <= 5264.000000 ) {
                 return {
                 pane: 'pane_Precios_por_Departamento_2',
                 opacity: 1,
@@ -374,7 +374,7 @@
         bounds_group.addLayer(layer_Precios_por_Departamento_2);
         map.addLayer(layer_Precios_por_Departamento_2);
         var overlaysTree = [
-            {label: 'Precios_por_Departamento<br /><table><tr><td style="text-align: center;"><img src="legend/Precios_por_Departamento_2_340036210.png" /></td><td>3400 - 3621</td></tr><tr><td style="text-align: center;"><img src="legend/Precios_por_Departamento_2_362140831.png" /></td><td>3621 - 4083</td></tr><tr><td style="text-align: center;"><img src="legend/Precios_por_Departamento_2_408348162.png" /></td><td>4083 - 4816</td></tr><tr><td style="text-align: center;"><img src="legend/Precios_por_Departamento_2_481652433.png" /></td><td>4816 - 5243</td></tr></table>', layer: layer_Precios_por_Departamento_2},
+            {label: 'Precios_por_Departamento<br /><table><tr><td style="text-align: center;"><img src="legend/Precios_por_Departamento_2_322035040.png" /></td><td>3220 - 3504</td></tr><tr><td style="text-align: center;"><img src="legend/Precios_por_Departamento_2_350440281.png" /></td><td>3504 - 4028</td></tr><tr><td style="text-align: center;"><img src="legend/Precios_por_Departamento_2_402847162.png" /></td><td>4028 - 4716</td></tr><tr><td style="text-align: center;"><img src="legend/Precios_por_Departamento_2_471652643.png" /></td><td>4716 - 5264</td></tr></table>', layer: layer_Precios_por_Departamento_2},
             {label: '<img src="legend/Lmite_Departamental_1.png" /> Límite_Departamental ', layer: layer_Lmite_Departamental_1},
             {label: "OSM Standard", layer: layer_OSMStandard_0},]
         var lay = L.control.layers.tree(null, overlaysTree,{
